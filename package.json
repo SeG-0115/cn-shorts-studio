@@ -1,0 +1,59 @@
+{
+  "name": "cn-shorts-studio",
+  "version": "1.0.0",
+  "description": "Executable Agent Skill & open-source Chinese vertical short-video production engine (Douyin/Xiaohongshu/Bilibili safe zones, semantic 2-line captions, Viterbi DP audio sync, polyphone guard, -14 LUFS ducked mixing, Remotion editorial templates).",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "remotion",
+    "short-video",
+    "douyin",
+    "chinese-captions",
+    "tts",
+    "lufs",
+    "video-automation"
+  ],
+  "bin": {
+    "cn-shorts": "./src/cli.ts"
+  },
+  "scripts": {
+    "demo": "tsx src/cli.ts render examples/demo-script.json --out output/demo",
+    "demo:mock": "tsx src/cli.ts render examples/demo-script.json --out output/demo-mock --tts mock",
+    "render": "tsx src/cli.ts render",
+    "polyphone": "tsx src/cli.ts polyphone",
+    "align": "tsx src/cli.ts align",
+    "mix": "tsx src/cli.ts mix",
+    "sfx": "tsx src/cli.ts sfx",
+    "qa": "tsx src/cli.ts qa",
+    "studio": "remotion studio src/video/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/studio.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/noise": "4.0.551",
+    "@remotion/paths": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@remotion/rough-notation": "4.0.551",
+    "@remotion/shapes": "4.0.551",
+    "dotenv": "^16.4.7",
+    "jieba-wasm": "^2.4.0",
+    "lucide-react": "^1.96.0",
+    "msedge-tts": "^2.1.1",
+    "pinyin-pro": "^3.29.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.551",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

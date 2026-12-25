@@ -1,0 +1,99 @@
+{
+  "id": "demo-cn-shorts",
+  "brand": {
+    "name": "CN SHORTS",
+    "badge": "开源工坊",
+    "episodeTag": "DEMO",
+    "accentColor": "#FF4D1A"
+  },
+  "title": "为什么开源 AI 短视频项目在中文抖音总是翻车？用一套工程护栏全解决",
+  "hashtags": ["#AI编程", "#开源项目", "#短视频自动化", "#Remotion"],
+  "cover": {
+    "kicker": "开源可运行 Demo",
+    "line1": "中文短视频自动化",
+    "line2": "别再当廉价 PPT！",
+    "line3": "一套护栏全搞定",
+    "subtitle": "语义双行字幕、多音字防错、负十四响度混音与抖音安全区硬约束",
+    "tags": ["语义断句", "多音字校准", "自动闪避", "安全区单测"],
+    "receipts": [
+      "中英混排绝不劈断热词与缩写",
+      "纯代码合成零版权音效 + -14 LUFS",
+      "抖音 9:16 安全区写进自动化单测"
+    ]
+  },
+  "audio": {
+    "ttsProvider": "edge",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+18%",
+    "style": "利落干脆、观点鲜明的中文科技短视频主播，标准普通话。",
+    "bgmBpm": 116,
+    "enableSfx": true,
+    "targetLufs": -14
+  },
+  "captions": {
+    "maxCharsPerLine": 15
+  },
+  "scenes": [
+    {
+      "layout": "hook",
+      "theme": "dark",
+      "kicker": "中文短视频痛点拆解",
+      "statBadge": "0 API KEY DEMO",
+      "headline": "AI 做中文短视频",
+      "headlineAccent": "为啥总像廉价 PPT？",
+      "callout": "字幕把“微调”和“服务器”劈成两半，配音把代码行念错，字幕掉到底部全被抖音标题挡死。",
+      "narration": "很多开源 AI 短视频工具看着很酷，一拿来做中文抖音就翻车。要么字幕胡乱断句把关键词劈成两半，要么把代码行和微调全念错，或者字幕掉到最底下被标题挡得死死的。"
+    },
+    {
+      "layout": "evidence-diff",
+      "theme": "cream",
+      "headline": "语义断句 + 多音字防错",
+      "highlightWord": "多音字防错",
+      "statBadge": "VITERBI DP",
+      "anchorPhrase": "所以我们把",
+      "codeDiff": {
+        "fileName": "caption-align.ts",
+        "badgeText": "NO BROKEN WORDS",
+        "lines": [
+          { "kind": "removed", "lineNo": 12, "code": "以前 AI 最多当面摆 / 烂说抱歉，微调(diào)数据" },
+          { "kind": "added", "lineNo": 13, "code": "以前 AI 最多当面摆烂\\n说抱歉，微调(tiáo)数据" },
+          { "kind": "added", "lineNo": 14, "code": "// 20ms RMS 静音谷 + 全局 Viterbi DP 精准咬合" }
+        ]
+      },
+      "popup": "中英混排绝不劈断热词，多音字自动注入校验！",
+      "narration": "所以我们把整套工程护栏抽成了开源项目。中英混排按真实词边界排成两行，绝不劈断热词，再用全局动态规划紧咬音频停顿，同时自动检测微调和一行等多音字。"
+    },
+    {
+      "layout": "bullets",
+      "theme": "dark",
+      "headline": "响度混音与安全区硬约束",
+      "highlightWord": "安全区硬约束",
+      "statBadge": "-14 LUFS",
+      "anchorPhrase": "画面和声音",
+      "bullets": [
+        {
+          "tag": "AUDIO",
+          "title": "零版权音效 + 人声自动闪避",
+          "detail": "纯代码合成 6 种转场与弹窗音效，人声响起自动压低 BGM，两遍 loudnorm 对齐 -14 LUFS。"
+        },
+        {
+          "tag": "SAFE ZONE",
+          "title": "抖音 9:16 安全区写进单元测试",
+          "detail": "顶部留白 >=160px、右侧 >=120px、字幕锁定 bottom 360px，并禁用 CSS 动画防渲染掉帧。"
+        }
+      ],
+      "narration": "画面和声音也全按实战标准拉齐。纯代码合成零版权音效，人声一开口自动压低背景音乐，两遍响度校准对齐负十四标准，抖音安全区直接写进自动化测试。"
+    },
+    {
+      "layout": "verdict",
+      "theme": "cream",
+      "headline": "一份脚本，直接出成片",
+      "highlightWord": "直接出成片",
+      "headlineAccent": "兼容主流 Coding Agent Skill",
+      "anchorPhrase": "不管你是",
+      "callout": "支持 JSON 剧本命令行渲染，也自带标准 SKILL.md，让你的 AI 编程助手按五步闭环稳定出片。",
+      "cta": "克隆仓库，运行 npm run demo 立即体验",
+      "narration": "不管你是自己跑命令行，还是挂给 AI 编程助手当技能包，只要写好脚本数据，一条命令就能吐出竖屏成片、双封面和字幕文件。"
+    }
+  ]
+}
